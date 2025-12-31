@@ -1,0 +1,63 @@
+.navbar-custom{
+
+background-color: black;
+}
+
+.nav-font{
+    font-size: 16px;
+}
+
+.navbar-toggler{
+    padding: 8px 12px;
+     border: 6px solid white;
+     border-radius: 50px;
+}
+
+#navigation{
+    background-color: transparent;
+    transition: background-color 0.9s ease-in-out;
+}
+#navigation.scrolled{
+    background-color: black;
+    box-shadow: 0 1px 5px hsla(0, 0%, 0%, 0.3);
+}
+
+
+.navbar .navbar-collapse {
+    text-align: center;
+}
+/* header */
+
+
+
+
+
+/* Section one */
+.seci-pad{
+        padding-top: 100px;
+    }
+
+     .spec {
+        transition: 0.6s; ;
+    }
+
+    .spec:hover {
+        transform: scale(1.06);
+        overflow: hidden;
+
+    }
+     .spec-2 {
+        transition: 0.6s; ;
+    }
+
+    .spec-2:hover {
+        transform: scale(1.06);
+
+    }
+    
+    .chef:hover{
+        transform: translateY(-19px);
+    }
+    .chef{
+        transition: .7s;
+    }

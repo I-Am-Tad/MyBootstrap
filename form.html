@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+  <link rel="stylesheet" href="bootstrap-4.6.2-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="font-awesome(4.7.0)/css/font-awesome.min.css">
+</head>
+
+<style>
+  .form-outer {
+    min-height: 100vh;
+    background-color: rgb(234, 235, 236);
+  }
+
+  .form-inner {
+    width: 100%;
+    max-width: 500px;
+  }
+</style>
+
+<body>
+
+  <div class="form-outer d-flex justify-content-center align-items-center px-3 py-3 pt-5 pb-5">
+    <div class="form-inner bg-white p-md-5 rounded">
+
+      <h2 class="font-weight-normal text-center text-dark mt-3 mb-4">Sign Up Here</h2>
+
+      <p class="text-center text-dark lead font-weight-bold">Please input details below</p>
+
+      <form>
+        <div class="form-group font-weight-bold">
+          <label for="email">Email address:</label>
+          <input type="email" class="form-control" placeholder="Enter email">
+        </div>
+        <div class="form-group font-weight-bold">
+          <label for="Username">Username:</label>
+          <input type="text" class="form-control" placeholder="Enter username">
+        </div>
+        <div class="form-group font-weight-bold mb-0">
+          <label for="pwd">Password:</label>
+          <input type="password" class="form-control" placeholder="Enter password">
+        </div>
+        <div class="d-flex justify-content-between align-items-center my-3">
+  
+          <div class="form-check  mb-0 font-weight-normal">
+            <label class="form-check-label">
+              <input type="checkbox" class="form-check-input" value="">
+              Remember me for 30 days
+            </label>
+          </div>
+
+          <div>
+            <p class="text-center mb-0">Forgot password <a href="" class="text-info">Click here</a></p>
+          </div>
+
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block mb-3">Sign Up</button>
+
+      </form>
+
+      <div class="g-sign flex-fill border rounded p-1 text-center shadow-lg">
+        <img src="images/google logo.png" alt="gooogle logo" style="width: 30px;">
+        <a href="" class="text-dark text-decoration-none">Sign in with google</a>
+      </div>
+
+      <p class="text-center mt-3 text-secondary">Don't have an account <a href="">sign up</a> </p>
+    </div>
+
+  </div>
+
+
+  <script src="jquery-3.7.1.min.js"></script>
+  <script src="bootstrap-4.6.2-dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>

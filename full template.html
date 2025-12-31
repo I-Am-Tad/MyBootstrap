@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="bootstrap-4.6.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="font-awesome(4.7.0)/css/font-awesome.min.css">
+    <title>Full Template</title>
+</head>
+
+
+<style>
+        img {
+            max-width: 100%;
+        }
+
+        :root {
+            scroll-behavior: smooth;
+        }
+
+        .navbar-custom {
+            background-color: rgb(1, 1, 49);
+            /* Indigo */
+        }
+
+        .navbar-brand.images {
+            background-color: white;
+        }
+
+        .font-weight-bold {
+            font-family: 'Arial Narrow' 'Franklin Gothic Medium', Arial, sans-serif;
+        }
+
+        .nav-link {
+            font-size: 18px;
+        }
+
+        .hero-items {
+            height: 90vh;
+            min-height: 650px;
+            background-size: cover;
+        }
+
+
+        .hero-items.one {
+            background-image: url(images/mansion\ pic.jpg);
+            opacity: 2;
+        }
+
+        .hero-items.two {
+            background-image: url(images/ttd.jpg);
+            filter: brightness(90%);
+        }
+
+        .hero-items.three {
+            background-image: url(images/porch.jpg);
+            filter: brightness(90%);
+            opacity: 3;
+        }
+
+        .fs-1 {
+            font-size: 60px;
+        }
+
+
+        .fs-2 {
+            font-size: 20px;
+            background-color: red;
+        }
+
+        .fs-3 {
+            font-size: 24px;
+        }
+
+        .carousel-indicators li {
+            height: 8px;
+            width: 8px;
+            background-color: black;
+            border-radius: 60%;
+            opacity: 0.8;
+        }
+
+        .carousel-indicators .active {
+            background-color: white;
+        }
+
+        .sec-pic-one {
+
+            width: 200px;
+            object-fit: cover;
+            padding-right: 0px;
+            padding-left: 0px;
+
+        }
+
+        .sec-pic-two {
+
+            width: 200px;
+            object-fit: cover;
+
+
+        }
+
+        .row {
+            padding-bottom: 80px;
+        }
+
+        .btn-view {
+            background-color: red;
+            padding: 9px 40px;
+            font-size: 20px;
+            text-decoration: none;
+        }
+
+        .sec-4p {
+            padding: 190px;
+            margin-bottom: -30px;
+
+        }
+
+        .bg-custom {
+            color: rgb(14, 14, 48);
+
+            padding: 90px 90px;
+            margin-bottom: -200px;
+        }
+
+        .img-fx {
+            background-image: url(images/82fcd3_afa3902081194bdca7ad9a51f9656e96~mv2_d_5618_3745_s_4_2.jpeg);
+            background-attachment: fixed;
+            height: 600px;
+            background-size: cover;
+        }
+
+        .design {
+            background-color: rgb(211, 208, 208);
+            padding: 10px;
+        }
+</style>
+
+<body>
+
+    <!-- Navigation bar Section -->
+    <nav class="navbar navbar-custom navbar-expand-md navbar-dark -top">
+        <!-- Brand -->
+        <a class="navbar-brand" href=""><i class="fa fa-home"></i> <span class="font-weight-bold">DWELL</span>
+            Properties </a>
+        <div>
+            <a href=""><i class="fa fa-instagram text-light pr-2"></i></a>
+            <a href=""><i class="fa fa-facebook text-light pr-2"></i></a>
+            <a href=""><i class="fa fa-twitter text-light pr-2"></i></a>
+            <a href=""><i class="fa fa-reddit text-light"></i></a>
+        </div>
+
+        <!-- Toggler/collapsibe Button -->
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navbar links -->
+        <div class="collapse navbar-collapse justify-content-end" id="collapsibleNavbar">
+
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link text-danger mr-3" href="#hdd">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link  text-light mr-3" href="#uno">Properties</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light mr-3" href="#ono">News</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light mr-3" href="#yab">Teams</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light mr-2" href="#cnt us">Contacts</a>
+                </li>
+                <div>
+            </ul>
+
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+
+    <header id="hdd">
+        <div id="demo" class="carousel slide" data-ride="carousel">
+
+            <!-- Indicators -->
+            <ul class="carousel-indicators">
+                <li data-target="#demo" data-slide-to="0" class="active"></li>
+                <li data-target="#demo" data-slide-to="1"></li>
+                <li data-target="#demo" data-slide-to="2"></li>
+            </ul>
+
+            <!-- The slideshow -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="hero-items one d-flex align-items-center justify-content-center">
+                        <div class="text-center text-md-center  w-100" style="max-width: 650px;">
+                            <h1 class="text-white  fs-1 mb-4">New Properties</h1>
+
+                            <p class="text-white fs-3 mb-5">EXCLUSIVELY BY DWELL</p>
+
+                            <a href="#una" class="btn text-white px-3 fs-2">Explore</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item active">
+                    <div class="hero-items one d-flex align-items-center justify-content-center">
+                        <div class="text-center text-md-center  w-100" style="max-width: 650px;">
+                            <h1 class="text-white  fs-1 mb-4">New Properties</h1>
+
+                            <p class="text-white fs-3 mb-5">EXCLUSIVELY BY DWELL</p>
+
+                            <a href="#una" class="btn text-white px-3 fs-2">Explore</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="hero-items three d-flex align-items-center justify-content-center">
+                        <div class="text-center text-md-center t w-100" style="max-width: 650px;">
+                            <h2 class="text-white fs-1 mb-4">New Properties</h2>
+
+                            <p class="text-white fs-3 mb-5">EXCLUSIVELY BY DWELL</p>
+
+                            <a href="" class="btn btn-danger text-white px-3 fs-2">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <section id="una">
+
+        <div class="pt-5 align-items-center justify-content-center ">
+            <h3 class="text-center mb-4" style="font-family: Cambria;">What are you looking for</h3>
+        </div>
+        <div class="container-lg">
+            <div class="row d-flex justify-content-center align-items-center">
+                <div class="col-12 col-sm-6 col-lg-6 ">
+                    <img src="images/82fcd3_48d7bda4accf4beea4cad4e58588a4c6~mv2_d_3000_2002_s_2.jpg"
+                        class="sec-pic-one w-100" alt="A tudor house">
+
+
+                </div>
+                <div class="col-12 col-sm-6 col-lg-6">
+                    <img src="images/82fcd3_5a0a204eb6d04dd7b6e8685c35d8691b~mv2_d_3000_2000_s_2.jpg"
+                        class="sec-pic-two w-100" alt="A tudor house">
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="uno">
+        <div class=" align-items-center justify-content-center">
+            <h3 class="text-center pb-2">New Properties</h3>
+            <p class="text-center display-4">For Sale</p>
+        </div>
+        <div class=" row d-flex container-lg mx-auto">
+            <div class="col-12 col-md-6 col-lg-6">
+                <img src="images/mansion pic.jpg" class="w-100 " style="object-fit: cover;" alt="A tudor house">
+
+                <div class="pt-5 pl-4 shadow-lg brd-line" style="background-color: rgb(252, 250, 250);">
+
+                    <h4 class="pb-2">17081 Perry Street</h4>
+
+                    <p class="pb-2 " style="font-size: 18px;">San Francisco, CA, USA</p>
+
+                    <p class="pb-5 mb-5" style="font-size: 26px;">$850,000</p>
+
+                </div>
+
+            </div>
+
+             <div class="col-12 col-md-6 col-lg-6">
+                <img src="images/mansion pic.jpg" class="w-100 " style="object-fit: cover;" alt="A tudor house">
+
+                <div class="pt-5 pl-4 shadow-lg brd-line" style="background-color: rgb(252, 250, 250);">
+
+                    <h4 class="pb-2">17081 Perry Street</h4>
+
+                    <p class="pb-2 " style="font-size: 18px;">San Francisco, CA, USA</p>
+
+                    <p class="pb-5 mb-5" style="font-size: 26px;">$850,000</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-6 ">
+                <img src="images/Image-place-holder(3).jpeg" class="w-100 ob" style="object-fit: cover; height: 238px;"
+                    alt="A tudor house">
+                <div class="pt-5 pl-4 shadow-lg" style="background-color: rgb(252, 250, 250);">
+                    <h4 class="pb-2">52591 Union Boulevard</h4>
+
+                    <p class="pb-2 " style="font-size: 18px;">San Francisco, CA, USA</p>
+
+                    <p class="pb-5 mb-5" style="font-size: 26px;">$580,000</p>
+
+                </div>
+
+            </div>
+
+           <div class="col-12 col-md-6 col-lg-6 ">
+                <img src="images/Image-place-holder(3).jpeg" class="w-100 ob" style="object-fit: cover; height: 238px;"
+                    alt="A tudor house">
+                <div class="pt-5 pl-4 shadow-lg" style="background-color: rgb(252, 250, 250);">
+                    <h4 class="pb-2">52591 Union Boulevard</h4>
+
+                    <p class="pb-2 " style="font-size: 18px;">San Francisco, CA, USA</p>
+
+                    <p class="pb-5 mb-5" style="font-size: 26px;">$580,000</p>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="align-items-center justify-content-center d-flex">
+
+            <a href="" class=" text-white text-center btn-view">View More</a>
+        </div>
+
+    </section>
+
+    <section id="ono">
+        <div class=" align-items-center justify-content-center">
+
+            <p class="lead text-center display-4 pt-5">For Rent</p>
+        </div>
+        <div class=" row d-flex container-lg mx-auto">
+            <div class="col-12 col-md-6 col-lg-6 brd-line">
+                <img src="images/mansion pic.jpg" class="w-100 " style="object-fit: cover;" alt="A tudor house">
+
+                <div class="pt-5 pl-4 shadow-lg" style="background-color: rgb(252, 250, 250);">
+
+                    <h4 class="pb-2">17081 Perry Street</h4>
+
+                    <p class="pb-2 " style="font-size: 18px;">San Francisco, CA, USA</p>
+
+                    <p class="pb-5 mb-5" style="font-size: 26px;">$850,000</p>
+                </div>
+
+            </div>
+
+             <div class="col-12 col-md-6 col-lg-6 brd-line">
+                <img src="images/mansion pic.jpg" class="w-100 " style="object-fit: cover;" alt="A tudor house">
+
+                <div class="pt-5 pl-4 shadow-lg" style="background-color: rgb(252, 250, 250);">
+
+                    <h4 class="pb-2">17081 Perry Street</h4>
+
+                    <p class="pb-2 " style="font-size: 18px;">San Francisco, CA, USA</p>
+
+                    <p class="pb-5 mb-5" style="font-size: 26px;">$850,000</p>
+                </div>
+
+            </div>
+
+
+            <div class="col-12 col-md-6 col-lg-6 ">
+                <img src="images/Image-place-holder(3).jpeg" class="w-100 ob" style="object-fit: cover; height: 238px;"
+                    alt="A tudor house">
+                <div class="pt-5 pl-4 shadow-lg" style="background-color: rgb(252, 250, 250);">
+                    <h4 class="pb-2">52591 Union Boulevard</h4>
+
+                    <p class="pb-2 " style="font-size: 18px;">San Francisco, CA, USA</p>
+
+                    <p class="pb-5 mb-5" style="font-size: 26px;">$580,000</p>
+
+                </div>
+
+            </div>
+
+             <div class="col-12 col-md-6 col-lg-6 ">
+                <img src="images/Image-place-holder(3).jpeg" class="w-100 ob" style="object-fit: cover; height: 238px;"
+                    alt="A tudor house">
+                <div class="pt-5 pl-4 shadow-lg" style="background-color: rgb(252, 250, 250);">
+                    <h4 class="pb-2">52591 Union Boulevard</h4>
+
+                    <p class="pb-2 " style="font-size: 18px;">San Francisco, CA, USA</p>
+
+                    <p class="pb-5 mb-5" style="font-size: 26px;">$580,000</p>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="align-items-center justify-content-center d-flex">
+
+            <a href="" class=" text-white text-center btn-view">View More</a>
+
+        </div>
+    </section>
+
+    <section id="yab" class="text-center font-weight-normal">
+
+        <h4 class="font-weight-normal mb-md-0 pt-5 pb-0 mx-auto px-5 py-5"
+            style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size: 40px;">
+            Client Stories</h4>
+
+        <div class="bg-custom pt-4">
+            <div class=" mx-auto" style=" max-width: 900px; width: 100vw;">
+                <div id="fomo" class="carousel slide" data-ride="carousel">
+                    <ul class="carousel-indicators">
+                        <li data-target="#fomo" data-slide-to="0" class="active"></li>
+                        <li data-target="#fomo" data-slide-to="1"></li>
+                        <li data-target="#fomo" data-slide-to="2"></li>
+                    </ul>
+
+                    <!-- The slideshow -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="bg-secondary d-flex align-items-center justify-content-center w-100">
+                                <div class="" style="font-size: 18px; padding:18px; ">
+
+                                    <p class="text-light">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem
+                                        repellendus tempore corporis deserunt eum mollitia impedit molestias sunt,
+                                        explicabo
+                                        perspiciatis quaerat magni distinctio sint minima. Et sequi perspiciatis non
+                                        numquam quo
+                                        asperiores, neque magni veniam illo quaerat ut autem dolor incidunt voluptatibus
+                                        repellat
+                                        nostrum blanditiis laboriosam ipsa, doloremque nulla! Cupiditate.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="bg-secondary d-flex align-items-center justify-content-center">
+                                <div class="" style="font-size: 18px; padding:18px;">
+
+                                    <p class="text-light">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem
+                                        repellendus tempore corporis deserunt eum mollitia impedit molestias sunt,
+                                        explicabo
+                                        perspiciatis quaerat magni distinctio sint minima. Et sequi perspiciatis non
+                                        numquam quo
+                                        asperiores, neque magni veniam illo quaerat ut autem dolor incidunt voluptatibus
+                                        repellat
+                                        nostrum blanditiis laboriosam ipsa, doloremque nulla! Cupiditate.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="bg-secondary d-flex align-items-center justify-content-center">
+                                <div class="" style="font-size: 18px; padding: 30px;">
+
+                                    <p class="text-light">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem
+                                        repellendus tempore corporis deserunt eum mollitia impedit molestias sunt,
+                                        explicabo
+                                        perspiciatis quaerat magni distinctio sint minima. Et sequi perspiciatis non
+                                        numquam quo
+                                        asperiores, neque magni veniam illo quaerat ut autem dolor incidunt voluptatibus
+                                        repellat
+                                        nostrum blanditiis laboriosam ipsa, doloremque nulla! Cupiditate.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="img-fx">
+            <p class="">Lorem ipsum dolor sit.</p>
+        </div>
+
+        <div class="design">
+            <div class="container-lg">
+
+                <div>
+                    <p class="text-center py-5" style="font-size: 30px;">Your Dream House Is One Step Away </p>
+                </div>
+
+                <div class="row d-flex justify-content-center text-align-center mt-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <i class="fa fa-phone mb-3" style="font-size: 75px; color: rgb(216, 23, 23);"></i>
+                        <h6 class="mb-3 font-weight-bold" style="font-size: 20px;">Call Us</h6>
+                        <p>Free Calls
+                            <br>
+                            1-800-000-000
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <i class="fa fa-map-marker mb-3" style="font-size: 75px; color: rgb(216, 24, 24);"></i>
+                        <h6 class="mb-3 font-weight-bold" style="font-size: 20px;">Find Us</h6>
+                        <p>500 Terry Francine St.
+                            <br>
+                            San Francisco, CA 94158
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <i class="fa fa-envelope-o mb-3" style="font-size: 75px; color: rgb(216, 23, 23);"></i>
+                        <h6 class="mb-3 font-weight-bold" style="font-size: 20px;">Email Us</h6>
+                        <p>Direct Email
+                            <br>
+                            info@mysite.com
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cnt us">
+        <div class="container-fluid py-0 pt-0">
+            <div class="row navbar-custom d-flex justify-content-start text-align-center px-3">
+                <div class="col-12 col-md-6 col-lg-6">
+                    <h4 class="font-weight-normal text-light py-5">FIND YOUR <br>
+                        NEXT HOME
+                    </h4>
+                    <div>
+                        <p class="font-weight-normal text-light py-5">Lorem ipsum dolor sit amet consectetur,
+                            adipisicing elit. <br> Non repellat nostrum hic veritatis deserunt <br> sunt quae fugiat
+                            enim, eum
+                            ducimus repellendus amet saepe<br> iure nisi totam alias harum reprehenderit obcaecati..
+                            <br>
+                            Lorem ipsum dolor sit amet consectetur,
+                            adipisicing elit. <br> Non repellat nostrum hic veritatis deserunt <br> sunt quae fugiat
+                            enim, eum
+                            ducimus repellendus amet saepe<br> iure nisi totam alias harum reprehenderit obcaecati..
+                        </p>
+                    </div>
+                </div>
+
+                <div class="text-light">
+                    <h4 class="text-light font-weight-normal py-5 ">CONTACT US</h4>
+
+                    <div>
+                        <form class="">
+                            <div class="row pb-4">
+                                <div class="col-12 col-md-6 col-lg-6">
+                                    <label>First name</label>
+                                    <input type="text" class="form-control border-collapse" id="name"
+                                        placeholder="first name" name="">
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-6">
+                                    <label>Last name</label>
+                                    <input type="text" class="form-control" placeholder="last name" name="">
+                                </div>
+                            </div>
+                        </form>
+
+                        <form action="/action_page.php">
+                            <div class="form-group">
+                                <label for="email">Email address:</label>
+                                <input type="email" class="form-control py-4" placeholder="Enter email" id="email">
+                            </div>
+
+                            <p class="pt-3">Intrested in</p>
+                            <div class="form-group form-check pt-">
+
+                                <label class="form-check-label pr-5">
+                                    <input class="form-check-input" type="radio"> Buy
+                                </label>
+                                <label class="form-check-label pr-5">
+                                    <input class="form-check-input" type="radio"> Rent
+                                </label>
+                                <label class="form-check-label pr-5">
+                                    <input class="form-check-input" type="radio"> other
+                                </label>
+                            </div>
+
+                            <label>Message</label>
+                            <div class="form-group d-flex">
+                                <input type="text" class="form-control py-5">
+                                <div>
+                                    <a href="" class="btn btn-outline-danger py-3 ml-3 ml-md-3">SUBMIT</a>
+                                </div>
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+    <footer class="bg-dark text-light py-5">
+        <div class="container-lg">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-6">
+                    <a class="navbar-brand text-light" href=""><i class="fa fa-home"></i> <span
+                            class="font-weight-bold ">DWELL</span> Properties </a>
+                </div>
+                <div class="col-12 col-md-6 col-lg-6 text-align-center px-5">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link text-danger mr-3" href="#hdd">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link  text-light mr-3" href="#uno">Properties</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light mr-3" href="#ono">News</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light mr-3" href="#yab">Teams</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light mr-2" href="#cnt us">Contacts</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-6 text-align-center px-5">
+                    500 Terry Francine Street
+                    <br>
+                    San Francisco, CA 94158
+                    <br>
+                    info@mysite.com
+                </div>
+
+                <div class="pt-5">
+                    <i class="fa fa-facebook ml-4"></i><i class="fa fa-twitter ml-3"></i><i
+                        class="fa fa-linkedin ml-3"></i><i class="fa fa-youtube-play ml-3"></i>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src=" jquery-3.7.1.min.js"></script>
+
+    <script src="bootstrap-4.6.2-dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>
